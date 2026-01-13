@@ -1,0 +1,19 @@
+task,index,label
+age,0,0-2
+age,1,3-9
+age,2,10-19
+age,3,20-29
+age,4,30-39
+age,5,40-49
+age,6,50-59
+age,7,60-69
+age,8,more than 70
+gender,0,Male
+gender,1,Female
+race,0,East Asian
+race,1,Indian
+race,2,Black
+race,3,White
+race,4,Middle Eastern
+race,5,Latino_Hispanic
+race,6,Southeast Asian
